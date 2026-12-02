@@ -32,7 +32,7 @@ Ink Browser is a calm web browser made for E Ink devices. Until version 1.1 it w
 - Wake lock and audio settings: for video and audio on web pages
 
 ## Third-party software
-Ink Browser uses Mozilla GeckoView 160.0, unmodified, under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/). Its source code is at [archive.mozilla.org](https://archive.mozilla.org/pub/firefox/releases/160.0/source/). The app also uses AndroidX and Jetpack Compose, Kotlin, OkHttp, ZXing and Readability4J (Apache 2.0), jsoup and Tabler Icons (MIT) and the Lato font (SIL OFL 1.1); the full licence texts are in the app under About.
+Ink Browser uses Mozilla GeckoView 161.0, unmodified, under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/). Its source code is at [archive.mozilla.org](https://archive.mozilla.org/pub/firefox/releases/161.0/source/). The app also uses AndroidX and Jetpack Compose, CameraX, Media3, Guava, SnakeYAML, Kotlin, ZXing and Readability4J (Apache 2.0), SLF4J and jsoup (MIT) and the Lato font (SIL OFL 1.1); the full licence texts are in the app under Settings, Open source licenses.
 
 AdGuard AdBlocker isn't part of this app: you add it yourself from Mozilla Add-ons. It is a separate add-on made by AdGuard, and their terms and privacy policy apply to it. Ink Browser is an independent app by Tintako, not connected with Mozilla or AdGuard.
 
