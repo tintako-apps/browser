@@ -2,12 +2,12 @@
 
 # Ink Browser
 
-Ink Browser is a calm web browser made for E Ink devices. Until version 1.1 it was called Browser. Pages turn screen by screen, and there are no Google services.
+Ink Browser is a calm web browser made for E Ink devices. Until version 1.1 it was called Browser. You scroll with a finger or move one screen at a time with the volume keys, and there are no Google services.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/tintako)
 
 ## What it can do
-- **Calm reading:** pages, the reader and lists scroll with your finger, with a thin position bar at the edge; the volume keys move one screen
+- **Calm reading:** pages, the reader and lists scroll with your finger, with a thin position bar at the edge; the volume keys move one screen, or set the volume while a page plays sound
 - **Reader mode:** only the text of an article, with text size and bookmark on a pull-out bar
 - **Top row:** Tabs on the left, the page's name in the middle with refresh, and Settings on the right. Tap the name to type an address or a search
 - **Tabs:** up to three, classic or private, in one window with QR code, bookmark and reader mode for the page you're on, and Bookmarks, History and Downloads
@@ -32,7 +32,7 @@ Ink Browser is a calm web browser made for E Ink devices. Until version 1.1 it w
 - Wake lock and audio settings: for video and audio on web pages
 
 ## Third-party software
-Ink Browser uses Mozilla GeckoView 161.0, unmodified, under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/). Its source code is at [archive.mozilla.org](https://archive.mozilla.org/pub/firefox/releases/161.0/source/). The app also uses AndroidX and Jetpack Compose, CameraX, Media3, Guava, SnakeYAML, Kotlin, ZXing and Readability4J (Apache 2.0), SLF4J and jsoup (MIT) and the Lato font (SIL OFL 1.1); the full licence texts are in the app under Settings, Open source licenses.
+Ink Browser uses Mozilla GeckoView 162.0.2, unmodified, under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/). Its source code is at [archive.mozilla.org](https://archive.mozilla.org/pub/firefox/releases/162.0.2/source/). The app also uses AndroidX and Jetpack Compose, CameraX, Media3, Guava, Dagger, Jakarta Dependency Injection, SnakeYAML, Kotlin, ZXing and Readability4J (Apache 2.0), SLF4J and jsoup (MIT) and the Lato font (SIL OFL 1.1); the full licence texts are in the app under Settings, Open source licenses.
 
 AdGuard AdBlocker isn't part of this app: you add it yourself from Mozilla Add-ons. It is a separate add-on made by AdGuard, and their terms and privacy policy apply to it. Ink Browser is an independent app by Tintako, not connected with Mozilla or AdGuard.
 
